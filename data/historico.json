@@ -4895,8 +4895,20 @@
   ],
   "2026-12-15": [
     {
+      "artist": "Code Kunst, Jungkook, Jung Kook of BTS",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "chartId": "billboard_co_hot100",
+      "pos": null
+    },
+    {
       "artist": "BTS",
-      "title": "NORMAL",
+      "title": "SWIM",
+      "chartId": "billboard_co_hot100",
+      "pos": 51
+    },
+    {
+      "artist": "Code Kunst, Jungkook, Jung Kook of BTS",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
       "chartId": "deezer_co_top100",
       "pos": null
     },
@@ -4907,8 +4919,8 @@
       "pos": 96
     },
     {
-      "artist": "BTS",
-      "title": "NORMAL",
+      "artist": "Code Kunst, Jungkook, Jung Kook of BTS",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
       "chartId": "deezer_trending_co",
       "pos": null
     },
@@ -4919,8 +4931,8 @@
       "pos": null
     },
     {
-      "artist": "BTS",
-      "title": "NORMAL",
+      "artist": "Code Kunst, Jungkook, Jung Kook of BTS",
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
       "chartId": "deezer_top_global",
       "pos": null
     },
